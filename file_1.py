@@ -1,5 +1,6 @@
 import random
 
-numero = random.randint(1,5000)
+for i in range(5):
+    numero = random.randint(1,5000)
+    print(numero)
 
-print(numero)
